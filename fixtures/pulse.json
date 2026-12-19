@@ -1,0 +1,4 @@
+{
+ "user":"wearer-3","window":"window-88","sample_key":"window-summary","sequence":1,"captured":"2026-12-01T14:45:00+00:00","sensor":"strap-1","method":"chest-summary",
+ "signals":[{"kind":"heart_rate","value":142,"unit":"bpm","quality":"measured"},{"kind":"power","value":310,"unit":"W","quality":"estimated"},{"kind":"duration","value":2700000,"unit":"ms","quality":"measured"}]
+}

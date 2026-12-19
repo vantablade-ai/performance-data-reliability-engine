@@ -1,0 +1,17 @@
+{
+  "tenant": "demo", "athlete": "athlete-01", "name": "Alex Synthetic",
+  "session": "session-01", "label": "Strength and cycle training 2026-12-01",
+  "bindings": [
+    ["forge", "lifter-7", "workout-42"],
+    ["stride", "rider-12", "ride-91"],
+    ["pulse", "wearer-3", "window-88"]
+  ],
+  "authorities": [
+    ["external_load", "forge", "rack-1", "squat-mean-concentric"],
+    ["repetitions", "forge", "rack-1", "squat-mean-concentric"],
+    ["bar_velocity", "forge", "rack-1", "squat-mean-concentric"],
+    ["power", "stride", "erg-1", "cycle-summary"],
+    ["duration", "pulse", "strap-1", "chest-summary"],
+    ["heart_rate", "pulse", "strap-1", "chest-summary"]
+  ]
+}

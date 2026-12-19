@@ -1,0 +1,5 @@
+[
+  {"set_id":"set-1","version":1,"lifter":"lifter-7","workout":"workout-42","recorded_at":"2026-12-01T08:00:00-06:00","device":"rack-1","protocol":"squat-mean-concentric","load":{"value":100,"unit":"kg","quality":"measured"},"reps":{"value":8,"unit":"count","quality":"measured"},"velocity":{"value":60,"unit":"cm/s","quality":"measured"}},
+  {"set_id":"set-2","version":1,"lifter":"lifter-7","workout":"workout-42","recorded_at":"2026-12-01T08:04:00-06:00","device":"rack-1","protocol":"squat-mean-concentric","load":{"value":100,"unit":"kg","quality":"measured"},"reps":{"value":8,"unit":"count","quality":"measured"},"velocity":{"value":50,"unit":"cm/s","quality":"measured"}},
+  {"set_id":"set-3","version":1,"lifter":"lifter-7","workout":"workout-42","recorded_at":"2026-12-01T08:08:00-06:00","device":"rack-1","protocol":"squat-mean-concentric","load":{"value":100,"unit":"kg","quality":"measured"},"reps":{"value":8,"unit":"count","quality":"measured"},"velocity":{"value":45,"unit":"cm/s","quality":"estimated"}}
+]

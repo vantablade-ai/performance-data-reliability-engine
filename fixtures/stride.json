@@ -1,0 +1,4 @@
+{
+ "activity":{"id":"ride-summary","revision":1,"participant":"rider-12","session":"ride-91","at":"2026-12-01T14:45:00Z","device":"erg-1","protocol":"cycle-summary"},
+ "statistics":{"watts":{"value":0.24,"unit":"kW","quality":"measured"},"elapsed":{"value":30,"unit":"min","quality":"measured"}}
+}

@@ -1,0 +1,708 @@
+{
+  "stages": [
+    {
+      "stage": "initial",
+      "outcome": "accepted",
+      "reason": "initial_revisions_applied",
+      "volume_load_kg_reps": 2400.0,
+      "mean_bar_velocity_m_s": 0.55,
+      "peak_bar_velocity_m_s": 0.6,
+      "average_power_w": 240.0,
+      "duration_s": 2700.0,
+      "quality_counts": {
+        "measured": 11,
+        "estimated": 1,
+        "missing": 0
+      },
+      "completeness": 1.0,
+      "volume_provenance": [
+        {
+          "provider": "forge",
+          "record": "set-1",
+          "revision": 1,
+          "device": "rack-1",
+          "protocol": "squat-mean-concentric"
+        },
+        {
+          "provider": "forge",
+          "record": "set-2",
+          "revision": 1,
+          "device": "rack-1",
+          "protocol": "squat-mean-concentric"
+        },
+        {
+          "provider": "forge",
+          "record": "set-3",
+          "revision": 1,
+          "device": "rack-1",
+          "protocol": "squat-mean-concentric"
+        }
+      ]
+    },
+    {
+      "stage": "duplicate",
+      "outcome": "duplicate",
+      "reason": "delivery_replay",
+      "volume_load_kg_reps": 2400.0,
+      "mean_bar_velocity_m_s": 0.55,
+      "peak_bar_velocity_m_s": 0.6,
+      "average_power_w": 240.0,
+      "duration_s": 2700.0,
+      "quality_counts": {
+        "measured": 11,
+        "estimated": 1,
+        "missing": 0
+      },
+      "completeness": 1.0,
+      "volume_provenance": [
+        {
+          "provider": "forge",
+          "record": "set-1",
+          "revision": 1,
+          "device": "rack-1",
+          "protocol": "squat-mean-concentric"
+        },
+        {
+          "provider": "forge",
+          "record": "set-2",
+          "revision": 1,
+          "device": "rack-1",
+          "protocol": "squat-mean-concentric"
+        },
+        {
+          "provider": "forge",
+          "record": "set-3",
+          "revision": 1,
+          "device": "rack-1",
+          "protocol": "squat-mean-concentric"
+        }
+      ]
+    },
+    {
+      "stage": "correction",
+      "outcome": "accepted",
+      "reason": "revision_applied",
+      "volume_load_kg_reps": 2200.0,
+      "mean_bar_velocity_m_s": 0.55,
+      "peak_bar_velocity_m_s": 0.6,
+      "average_power_w": 240.0,
+      "duration_s": 2700.0,
+      "quality_counts": {
+        "measured": 11,
+        "estimated": 1,
+        "missing": 0
+      },
+      "completeness": 1.0,
+      "volume_provenance": [
+        {
+          "provider": "forge",
+          "record": "set-1",
+          "revision": 1,
+          "device": "rack-1",
+          "protocol": "squat-mean-concentric"
+        },
+        {
+          "provider": "forge",
+          "record": "set-2",
+          "revision": 1,
+          "device": "rack-1",
+          "protocol": "squat-mean-concentric"
+        },
+        {
+          "provider": "forge",
+          "record": "set-3",
+          "revision": 3,
+          "device": "rack-1",
+          "protocol": "squat-mean-concentric"
+        }
+      ]
+    },
+    {
+      "stage": "out_of_order",
+      "outcome": "stale",
+      "reason": "older_source_revision",
+      "volume_load_kg_reps": 2200.0,
+      "mean_bar_velocity_m_s": 0.55,
+      "peak_bar_velocity_m_s": 0.6,
+      "average_power_w": 240.0,
+      "duration_s": 2700.0,
+      "quality_counts": {
+        "measured": 11,
+        "estimated": 1,
+        "missing": 0
+      },
+      "completeness": 1.0,
+      "volume_provenance": [
+        {
+          "provider": "forge",
+          "record": "set-1",
+          "revision": 1,
+          "device": "rack-1",
+          "protocol": "squat-mean-concentric"
+        },
+        {
+          "provider": "forge",
+          "record": "set-2",
+          "revision": 1,
+          "device": "rack-1",
+          "protocol": "squat-mean-concentric"
+        },
+        {
+          "provider": "forge",
+          "record": "set-3",
+          "revision": 3,
+          "device": "rack-1",
+          "protocol": "squat-mean-concentric"
+        }
+      ]
+    },
+    {
+      "stage": "deletion",
+      "outcome": "deleted",
+      "reason": "tombstone_applied",
+      "volume_load_kg_reps": 1600.0,
+      "mean_bar_velocity_m_s": 0.55,
+      "peak_bar_velocity_m_s": 0.6,
+      "average_power_w": 240.0,
+      "duration_s": 2700.0,
+      "quality_counts": {
+        "measured": 9,
+        "estimated": 0,
+        "missing": 0
+      },
+      "completeness": 1.0,
+      "volume_provenance": [
+        {
+          "provider": "forge",
+          "record": "set-1",
+          "revision": 1,
+          "device": "rack-1",
+          "protocol": "squat-mean-concentric"
+        },
+        {
+          "provider": "forge",
+          "record": "set-2",
+          "revision": 1,
+          "device": "rack-1",
+          "protocol": "squat-mean-concentric"
+        }
+      ]
+    },
+    {
+      "stage": "stale_replay",
+      "outcome": "duplicate",
+      "reason": "same_source_revision",
+      "volume_load_kg_reps": 1600.0,
+      "mean_bar_velocity_m_s": 0.55,
+      "peak_bar_velocity_m_s": 0.6,
+      "average_power_w": 240.0,
+      "duration_s": 2700.0,
+      "quality_counts": {
+        "measured": 9,
+        "estimated": 0,
+        "missing": 0
+      },
+      "completeness": 1.0,
+      "volume_provenance": [
+        {
+          "provider": "forge",
+          "record": "set-1",
+          "revision": 1,
+          "device": "rack-1",
+          "protocol": "squat-mean-concentric"
+        },
+        {
+          "provider": "forge",
+          "record": "set-2",
+          "revision": 1,
+          "device": "rack-1",
+          "protocol": "squat-mean-concentric"
+        }
+      ]
+    }
+  ],
+  "current_summary": {
+    "tenant": "demo",
+    "athlete": "athlete-01",
+    "session": "session-01",
+    "volume_load_kg_reps": 1600.0,
+    "mean_bar_velocity_m_s": 0.55,
+    "peak_bar_velocity_m_s": 0.6,
+    "average_power_w": 240.0,
+    "duration_s": 2700.0,
+    "quality_counts": {
+      "measured": 9,
+      "estimated": 0,
+      "missing": 0
+    },
+    "completeness": 1.0,
+    "measured_fraction": 1.0,
+    "excluded_measurements": 3,
+    "volume_sets_included": 2,
+    "volume_sets_incomplete": 0,
+    "provenance": {
+      "external_load": [
+        {
+          "provider": "forge",
+          "record": "set-1",
+          "revision": 1,
+          "device": "rack-1",
+          "protocol": "squat-mean-concentric"
+        },
+        {
+          "provider": "forge",
+          "record": "set-2",
+          "revision": 1,
+          "device": "rack-1",
+          "protocol": "squat-mean-concentric"
+        }
+      ],
+      "repetitions": [
+        {
+          "provider": "forge",
+          "record": "set-1",
+          "revision": 1,
+          "device": "rack-1",
+          "protocol": "squat-mean-concentric"
+        },
+        {
+          "provider": "forge",
+          "record": "set-2",
+          "revision": 1,
+          "device": "rack-1",
+          "protocol": "squat-mean-concentric"
+        }
+      ],
+      "duration": [
+        {
+          "provider": "pulse",
+          "record": "window-summary",
+          "revision": 1,
+          "device": "strap-1",
+          "protocol": "chest-summary"
+        }
+      ],
+      "heart_rate": [
+        {
+          "provider": "pulse",
+          "record": "window-summary",
+          "revision": 1,
+          "device": "strap-1",
+          "protocol": "chest-summary"
+        }
+      ],
+      "volume_load": [
+        {
+          "provider": "forge",
+          "record": "set-1",
+          "revision": 1,
+          "device": "rack-1",
+          "protocol": "squat-mean-concentric"
+        },
+        {
+          "provider": "forge",
+          "record": "set-2",
+          "revision": 1,
+          "device": "rack-1",
+          "protocol": "squat-mean-concentric"
+        }
+      ],
+      "peak_bar_velocity": [
+        {
+          "provider": "forge",
+          "record": "set-1",
+          "revision": 1,
+          "device": "rack-1",
+          "protocol": "squat-mean-concentric"
+        }
+      ],
+      "mean_bar_velocity": [
+        {
+          "provider": "forge",
+          "record": "set-1",
+          "revision": 1,
+          "device": "rack-1",
+          "protocol": "squat-mean-concentric"
+        },
+        {
+          "provider": "forge",
+          "record": "set-2",
+          "revision": 1,
+          "device": "rack-1",
+          "protocol": "squat-mean-concentric"
+        }
+      ],
+      "average_power": [
+        {
+          "provider": "stride",
+          "record": "ride-summary",
+          "revision": 1,
+          "device": "erg-1",
+          "protocol": "cycle-summary"
+        }
+      ],
+      "quality_summary": [
+        {
+          "provider": "forge",
+          "record": "set-1",
+          "revision": 1,
+          "device": "rack-1",
+          "protocol": "squat-mean-concentric"
+        },
+        {
+          "provider": "forge",
+          "record": "set-2",
+          "revision": 1,
+          "device": "rack-1",
+          "protocol": "squat-mean-concentric"
+        },
+        {
+          "provider": "pulse",
+          "record": "window-summary",
+          "revision": 1,
+          "device": "strap-1",
+          "protocol": "chest-summary"
+        },
+        {
+          "provider": "stride",
+          "record": "ride-summary",
+          "revision": 1,
+          "device": "erg-1",
+          "protocol": "cycle-summary"
+        }
+      ]
+    },
+    "methodology": "authority-v1: measured only, equal sample weights, max reported session duration"
+  },
+  "current_measurements": [
+    {
+      "provider": "forge",
+      "record": "set-1",
+      "revision": 1,
+      "device": "rack-1",
+      "protocol": "squat-mean-concentric",
+      "timestamp": "2026-12-01T14:00:00Z",
+      "measurement": {
+        "metric": "external_load",
+        "value": 100.0,
+        "unit": "kg",
+        "quality": "measured"
+      },
+      "authoritative": true,
+      "exclusion_reason": null
+    },
+    {
+      "provider": "forge",
+      "record": "set-1",
+      "revision": 1,
+      "device": "rack-1",
+      "protocol": "squat-mean-concentric",
+      "timestamp": "2026-12-01T14:00:00Z",
+      "measurement": {
+        "metric": "repetitions",
+        "value": 8.0,
+        "unit": "count",
+        "quality": "measured"
+      },
+      "authoritative": true,
+      "exclusion_reason": null
+    },
+    {
+      "provider": "forge",
+      "record": "set-1",
+      "revision": 1,
+      "device": "rack-1",
+      "protocol": "squat-mean-concentric",
+      "timestamp": "2026-12-01T14:00:00Z",
+      "measurement": {
+        "metric": "bar_velocity",
+        "value": 0.6,
+        "unit": "m/s",
+        "quality": "measured"
+      },
+      "authoritative": true,
+      "exclusion_reason": null
+    },
+    {
+      "provider": "forge",
+      "record": "set-2",
+      "revision": 1,
+      "device": "rack-1",
+      "protocol": "squat-mean-concentric",
+      "timestamp": "2026-12-01T14:04:00Z",
+      "measurement": {
+        "metric": "external_load",
+        "value": 100.0,
+        "unit": "kg",
+        "quality": "measured"
+      },
+      "authoritative": true,
+      "exclusion_reason": null
+    },
+    {
+      "provider": "forge",
+      "record": "set-2",
+      "revision": 1,
+      "device": "rack-1",
+      "protocol": "squat-mean-concentric",
+      "timestamp": "2026-12-01T14:04:00Z",
+      "measurement": {
+        "metric": "repetitions",
+        "value": 8.0,
+        "unit": "count",
+        "quality": "measured"
+      },
+      "authoritative": true,
+      "exclusion_reason": null
+    },
+    {
+      "provider": "forge",
+      "record": "set-2",
+      "revision": 1,
+      "device": "rack-1",
+      "protocol": "squat-mean-concentric",
+      "timestamp": "2026-12-01T14:04:00Z",
+      "measurement": {
+        "metric": "bar_velocity",
+        "value": 0.5,
+        "unit": "m/s",
+        "quality": "measured"
+      },
+      "authoritative": true,
+      "exclusion_reason": null
+    },
+    {
+      "provider": "pulse",
+      "record": "window-summary",
+      "revision": 1,
+      "device": "strap-1",
+      "protocol": "chest-summary",
+      "timestamp": "2026-12-01T14:45:00Z",
+      "measurement": {
+        "metric": "power",
+        "value": 310.0,
+        "unit": "W",
+        "quality": "estimated"
+      },
+      "authoritative": false,
+      "exclusion_reason": "authority_mismatch"
+    },
+    {
+      "provider": "pulse",
+      "record": "window-summary",
+      "revision": 1,
+      "device": "strap-1",
+      "protocol": "chest-summary",
+      "timestamp": "2026-12-01T14:45:00Z",
+      "measurement": {
+        "metric": "duration",
+        "value": 2700.0,
+        "unit": "s",
+        "quality": "measured"
+      },
+      "authoritative": true,
+      "exclusion_reason": null
+    },
+    {
+      "provider": "pulse",
+      "record": "window-summary",
+      "revision": 1,
+      "device": "strap-1",
+      "protocol": "chest-summary",
+      "timestamp": "2026-12-01T14:45:00Z",
+      "measurement": {
+        "metric": "heart_rate",
+        "value": 142.0,
+        "unit": "bpm",
+        "quality": "measured"
+      },
+      "authoritative": true,
+      "exclusion_reason": null
+    },
+    {
+      "provider": "stride",
+      "record": "ride-summary",
+      "revision": 1,
+      "device": "erg-1",
+      "protocol": "cycle-summary",
+      "timestamp": "2026-12-01T14:45:00Z",
+      "measurement": {
+        "metric": "power",
+        "value": 240.0,
+        "unit": "W",
+        "quality": "measured"
+      },
+      "authoritative": true,
+      "exclusion_reason": null
+    },
+    {
+      "provider": "stride",
+      "record": "ride-summary",
+      "revision": 1,
+      "device": "erg-1",
+      "protocol": "cycle-summary",
+      "timestamp": "2026-12-01T14:45:00Z",
+      "measurement": {
+        "metric": "duration",
+        "value": 1800.0,
+        "unit": "s",
+        "quality": "measured"
+      },
+      "authoritative": false,
+      "exclusion_reason": "authority_mismatch"
+    },
+    {
+      "provider": "stride",
+      "record": "ride-summary",
+      "revision": 1,
+      "device": "erg-1",
+      "protocol": "cycle-summary",
+      "timestamp": "2026-12-01T14:45:00Z",
+      "measurement": {
+        "metric": "heart_rate",
+        "value": null,
+        "unit": "bpm",
+        "quality": "missing"
+      },
+      "authoritative": false,
+      "exclusion_reason": "authority_mismatch"
+    }
+  ],
+  "revision_history": [
+    {
+      "source": {
+        "deleted": false,
+        "device": "rack-1",
+        "external_athlete": "lifter-7",
+        "external_session": "workout-42",
+        "measurements": [
+          {
+            "metric": "external_load",
+            "quality": "measured",
+            "unit": "kg",
+            "value": 100.0
+          },
+          {
+            "metric": "repetitions",
+            "quality": "measured",
+            "unit": "count",
+            "value": 8.0
+          },
+          {
+            "metric": "bar_velocity",
+            "quality": "estimated",
+            "unit": "m/s",
+            "value": 0.45
+          }
+        ],
+        "protocol": "squat-mean-concentric",
+        "provider": "forge",
+        "record": "set-3",
+        "revision": 1,
+        "timestamp": "2026-12-01T14:08:00Z"
+      },
+      "fingerprint": "79fb63ac381a414b49fd5ea1cf61fc06d98224aafb4f21857fd0b09ae784fc44",
+      "delivery": "forge-2",
+      "tenant": "demo",
+      "athlete": "athlete-01",
+      "session": "session-01"
+    },
+    {
+      "source": {
+        "deleted": false,
+        "device": "rack-1",
+        "external_athlete": "lifter-7",
+        "external_session": "workout-42",
+        "measurements": [
+          {
+            "metric": "external_load",
+            "quality": "measured",
+            "unit": "kg",
+            "value": 100.0
+          },
+          {
+            "metric": "repetitions",
+            "quality": "measured",
+            "unit": "count",
+            "value": 8.0
+          },
+          {
+            "metric": "bar_velocity",
+            "quality": "estimated",
+            "unit": "m/s",
+            "value": 0.45
+          }
+        ],
+        "protocol": "squat-mean-concentric",
+        "provider": "forge",
+        "record": "set-3",
+        "revision": 2,
+        "timestamp": "2026-12-01T14:08:00Z"
+      },
+      "fingerprint": "5adece7fe36c6a70e36758f72585ecefe40a710aa0e8e28c2d5d434b7d734f48",
+      "delivery": "late-2",
+      "tenant": "demo",
+      "athlete": "athlete-01",
+      "session": "session-01"
+    },
+    {
+      "source": {
+        "deleted": false,
+        "device": "rack-1",
+        "external_athlete": "lifter-7",
+        "external_session": "workout-42",
+        "measurements": [
+          {
+            "metric": "external_load",
+            "quality": "measured",
+            "unit": "kg",
+            "value": 100.0
+          },
+          {
+            "metric": "repetitions",
+            "quality": "measured",
+            "unit": "count",
+            "value": 6.0
+          },
+          {
+            "metric": "bar_velocity",
+            "quality": "estimated",
+            "unit": "m/s",
+            "value": 0.45
+          }
+        ],
+        "protocol": "squat-mean-concentric",
+        "provider": "forge",
+        "record": "set-3",
+        "revision": 3,
+        "timestamp": "2026-12-01T14:08:00Z"
+      },
+      "fingerprint": "bff336477baf0da86ac4bc959285e0703f833f643cd0a021cb4f6c43cf2277f4",
+      "delivery": "correction-3",
+      "tenant": "demo",
+      "athlete": "athlete-01",
+      "session": "session-01"
+    },
+    {
+      "source": {
+        "deleted": true,
+        "device": "rack-1",
+        "external_athlete": "lifter-7",
+        "external_session": "workout-42",
+        "measurements": [],
+        "protocol": "squat-mean-concentric",
+        "provider": "forge",
+        "record": "set-3",
+        "revision": 4,
+        "timestamp": "2026-12-01T14:08:00Z"
+      },
+      "fingerprint": "2f2b23a57c274bd1f56959be80d1ec6e4e125433e1be2384fc70145ee94b03b3",
+      "delivery": "delete-4",
+      "tenant": "demo",
+      "athlete": "athlete-01",
+      "session": "session-01"
+    }
+  ],
+  "reconciled_results_identical": true,
+  "reopened_results_identical": true
+}
