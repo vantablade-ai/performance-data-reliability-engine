@@ -77,7 +77,7 @@ Current live snapshots are sorted by provider and source ID. The analytics layer
 |---|---|
 | Volume load (kg-reps) | Sum of `external_load_kg × repetitions` for complete authorized measured sets. Incomplete/estimated pairs excluded and counted. An actual measured zero can yield zero. |
 | Mean bar velocity (m/s) | Arithmetic mean of observed set-level mean velocities, equal weight per record, neither rep-weighted nor time-weighted. |
-| Peak observed bar velocity (m/s) | Maximum of the observed set-level mean velocities, not instantaneous intra-repetition peak. |
+| Maximum observed set-mean concentric velocity (m/s; API field `peak_bar_velocity_m_s`) | Maximum of the measured set-level mean concentric velocities, not instantaneous intra-repetition peak. |
 | Average power (W) | Arithmetic mean of authorized observed power records, equal record weight, not time-weighted. In demo one record reports the cycling segment summary. |
 | Duration (s) | Maximum authorized observed whole-session elapsed duration, not sum of potentially overlapping windows. Includes only measured values. |
 | Quality/completeness | Counts of measured, estimated and missing authorized reading slots. Completeness = (measured + estimated)/all authorized slots; measured fraction = measured/all authorized slots. Authority-excluded slots are separately counted. |
