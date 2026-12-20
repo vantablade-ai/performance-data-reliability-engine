@@ -9,3 +9,7 @@ __pycache__/
 *.egg-info/
 build/
 dist/
+
+# Local environment and credentials
+.env
+.env.*
