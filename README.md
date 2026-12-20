@@ -2,13 +2,13 @@
 
 [![CI](https://github.com/vantablade-ai/performance-data-reliability-engine/actions/workflows/ci.yml/badge.svg)](https://github.com/vantablade-ai/performance-data-reliability-engine/actions/workflows/ci.yml)
 
-VantaBlade's domain-specific engineering proof for reliable athlete measurement pipelines. Python · FastAPI · Pydantic · SQLite · pytest · Ruff.
+An engineering implementation for reliable athlete measurement pipelines, developed by VantaBlade. Python · FastAPI · Pydantic · SQLite · pytest · Ruff.
 
-## Commercial problem
+## The challenge
 
 Performance technology companies ingest heterogeneous measurements from training hardware, endurance systems and wearables. Providers resend deliveries, correct historical records and sometimes delete data. If the reporting layer treats every delivery as new activity or trusts arrival order, the same athlete can receive inconsistent training totals and misleading downstream analysis.
 
-This proof normalizes three synthetic provider contracts, resolves athlete and session identities explicitly, preserves immutable delivery and revision history, selects the highest valid source revision and computes traceable performance summaries from current records. A correction or tombstone changes the next query immediately.
+This implementation normalizes three synthetic provider contracts, resolves athlete and session identities explicitly, preserves immutable delivery and revision history, selects the highest valid source revision and computes traceable performance summaries from current records. A correction or tombstone changes the next query immediately.
 
 ## Try it offline
 
@@ -119,10 +119,10 @@ Executed locally on Python 3.14.4 with SQLite and the pinned runtime/test packag
 
 ## Engineering trade-offs and scope
 
-SQLite WAL with per-operation connections and serialized writes favors an inspectable, atomic single-file proof. Summaries are recomputed from the current revision pointers on demand. An explicit authority tuple prevents combining numerically similar measurements from different devices or methods. The synthetic source contracts require monotonic integer revisions and stable logical record IDs. Production providers without these guarantees need version-aware polling, authoritative snapshots, reconciliation of deletion markers, upstream change tokens or human review.
+SQLite WAL with per-operation connections and serialized writes favors an inspectable, atomic single-file implementation. Summaries are recomputed from the current revision pointers on demand. An explicit authority tuple prevents combining numerically similar measurements from different devices or methods. The synthetic source contracts require monotonic integer revisions and stable logical record IDs. Production providers without these guarantees need version-aware polling, authoritative snapshots, reconciliation of deletion markers, upstream change tokens or human review.
 
 The implementation demonstrates synthetic engineering behavior. Scientific validity, device calibration, physiological inference, coaching decisions, production concurrency/load, provider connectivity, privacy controls, operational retention, migrations and real athlete identity governance require separate work. Completeness describes known authoritative measurement slots and cannot detect an entire missing activity. See [architecture](docs/architecture.md) for calculations and limitations.
 
-## Relationship to previous VantaBlade proofs
+## Related engineering work
 
 This implementation applies the adapter and identity-review patterns of `reliable-data-intake-pipeline`, the revision and transaction patterns of `backend-reliability-case-study`, the immutable event and idempotency patterns of `reliable-webhook-workflow`, and the typed evidence and provenance concepts of `controlled-ai-decision-pipeline` to the performance domain. Domain contracts, authority rules, revision reconciliation and calculations were implemented independently. The sibling repositories were inspected read-only. See [infrastructure audit](docs/infrastructure-audit.md).
