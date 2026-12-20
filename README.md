@@ -1,5 +1,7 @@
 # Performance Data Reliability Engine
 
+[![CI](https://github.com/vantablade-ai/performance-data-reliability-engine/actions/workflows/ci.yml/badge.svg)](https://github.com/vantablade-ai/performance-data-reliability-engine/actions/workflows/ci.yml)
+
 VantaBlade's domain-specific engineering proof for reliable athlete measurement pipelines. Python · FastAPI · Pydantic · SQLite · pytest · Ruff.
 
 ## Commercial problem
@@ -68,7 +70,7 @@ A synthetic athlete completes three squat sets and a cycle segment during a 45-m
 | Delete third set (revision 4) | deleted | 1,600 |
 | Replay revision 3 after deletion | duplicate | 1,600 |
 
-Final computed summary: mean observed set velocity **0.55 m/s**, peak observed set velocity **0.60 m/s**, average observed cycle power **240 W**, session duration **2,700 s (45 min)**. The initial authoritative readings comprise 11 measured and one estimated observation. The final summary has nine measured observations and three excluded measurements. A missing heart-rate reading from Stride remains visible as `null` in the measurement view. The estimated third-set velocity never contributes to measured-only metrics. Reconciliation and database reopening reproduce the final summary exactly.
+Final computed summary: mean of measured set-mean concentric velocities **0.55 m/s**, maximum observed set-mean concentric velocity **0.60 m/s** (not instantaneous intra-repetition peak velocity), average observed cycle power **240 W**, session duration **2,700 s (45 min)**. The initial authoritative readings comprise 11 measured and one estimated observation. The final summary has nine measured observations and three excluded measurements. A missing heart-rate reading from Stride remains visible as `null` in the measurement view. The estimated third-set velocity never contributes to measured-only metrics. Reconciliation and database reopening reproduce the final summary exactly.
 
 [Actual machine-generated demonstration JSON](docs/demo-output.json) contains the current measurement views, quality counts, provenance and full correction/deletion history.
 
@@ -113,7 +115,7 @@ Executed locally on Python 3.14.4 with SQLite and the pinned runtime/test packag
 - Ruff lint and format checks passed. Python compilation passed.
 - Offline demonstration completed and reproduced the current summary after reconciliation and reopen. Independent demo runs produced byte-identical JSON.
 - Local Uvicorn startup and shutdown succeeded. The sandbox prevented a loopback TCP client request, while in-memory ASGI API tests passed.
-- Fresh package installation was blocked by unavailable package-index connectivity. An existing local dependency environment allowed full offline verification. GitHub Actions is configured for Python 3.11–3.14 and still needs its first remote run. See [verification record](docs/verification.md) for exact commands and limitations.
+- Local fresh installation was blocked by package-index connectivity, but [GitHub Actions run #1](https://github.com/vantablade-ai/performance-data-reliability-engine/actions/runs/50556400085) succeeded on Python 3.11, 3.12, 3.13 and 3.14, including fresh dependency installation, lint, formatting, compilation, tests and the offline demonstration. See [verification record](docs/verification.md) for exact commands and limitations.
 
 ## Engineering trade-offs and scope
 
