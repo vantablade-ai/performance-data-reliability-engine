@@ -65,9 +65,9 @@ class BodyLimit:
 
 def create_app(path=None):
     app = FastAPI(
-        title="Performance Data Reliability Engine",
+        title="Performance Data Reliability System",
         version="0.1.0",
-        description="Synthetic proof. Tenant namespacing is not authentication.",
+        description="Synthetic athlete data implementation. Tenant namespacing is not authentication.",
         responses={
             400: {"model": Error},
             404: {"model": Error},
