@@ -1,8 +1,17 @@
-# Performance Data Reliability Engine
+# Performance Data Reliability System
 
 [![CI](https://github.com/vantablade-ai/performance-data-reliability-engine/actions/workflows/ci.yml/badge.svg)](https://github.com/vantablade-ai/performance-data-reliability-engine/actions/workflows/ci.yml)
 
 An engineering implementation for reliable athlete measurement pipelines, developed by VantaBlade. Python · FastAPI · Pydantic · SQLite · pytest · Ruff.
+
+
+## From reliable measurements to AI-assisted decisions
+
+The [Performance Decision Intelligence System](https://github.com/vantablade-ai/performance-decision-intelligence-engine) builds on the measurement contracts and revision history implemented here. It consumes reproducible exports, computes strength-training observations and supplies validated evidence to a bounded AI reasoning provider.
+
+A historical correction can change a session's calculated volume from 2,400 to 2,200 kg-reps. The downstream system demonstrates why that correction matters: a previously approved training adjustment becomes stale and execution is blocked until the current evidence is reassessed.
+
+The projects are independently runnable. The integration uses versioned exports, not live synchronization; the AI-assisted workflow uses synthetic training data, a default mock provider and an optional OpenAI adapter that has not been evaluated live.
 
 ## The challenge
 
